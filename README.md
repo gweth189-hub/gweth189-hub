@@ -16,7 +16,7 @@
 <tbody>
 <tr><td align="left"><b>Based in</b></td><td align="left">nairobi kenya</td></tr>
 <tr><td align="left"><b>Core stack</b></td><td align="left">HTML · CSS</td></tr>
-<tr><td align="left"><b>On GitHub</b></td><td align="left">4 repositories · 1 stars · 26 contributions this year</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">5 repositories · 1 stars · 29 contributions this year</td></tr>
 </tbody>
 </table>
 
@@ -29,6 +29,15 @@
 <tr><td align="left"><b>Stack</b></td><td align="left">HTML</td></tr>
 <tr><td align="left"><b>Stars</b></td><td align="left">1</td></tr>
 <tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/gweth189-hub/My-LifeAtlas">My-LifeAtlas</a></td></tr>
+</tbody>
+</table>
+
+### <a href="https://github.com/gweth189-hub/gweth189-hub">gweth189-hub</a>
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/gweth189-hub/gweth189-hub">gweth189-hub</a></td></tr>
 </tbody>
 </table>
 
@@ -52,18 +61,6 @@
 </tbody>
 </table>
 
-### <a href="https://github.com/gweth189-hub/forgeflow-ai-public">forgeflow-ai-public</a>
-
-AI-powered action planning that turns real-world problems into practical, actionable solutions
-
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">HTML</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/gweth189-hub/forgeflow-ai-public">forgeflow-ai-public</a></td></tr>
-</tbody>
-</table>
-
 ## Skills
 
 ### Frontend
@@ -75,7 +72,7 @@ AI-powered action planning that turns real-world problems into practical, action
 <table>
 <thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
 <tbody>
-<tr><td align="right">26</td><td align="right">0 days</td><td align="right">4 days</td><td align="right">1</td><td align="right">4</td></tr>
+<tr><td align="right">29</td><td align="right">1 day</td><td align="right">4 days</td><td align="right">1</td><td align="right">5</td></tr>
 </tbody>
 </table>
 
